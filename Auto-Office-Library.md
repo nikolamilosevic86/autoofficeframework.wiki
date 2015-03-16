@@ -83,10 +83,10 @@ class CMSWord
 
 
 Interface of CMSExcel class is:
-
-class CMSExcel`
-{`
-protected:`
+```C++
+class CMSExcel
+{
+protected:
         HRESULT m_hr;
         IDispatch*      m_pEApp;
         IDispatch*  m_pBooks;
@@ -120,6 +120,8 @@ public:
         HRESULT Quit();
 };
 //This class will be commented soon
+
+```
 Also all of this methods from classes uses OLEMethod function. This is the function that uses COM to gain access to some remote objects and to invoke methods or to get or set some property. Coding in COM requires a lot of code, and this function enables to reuse the great amount of that code.
 
 Code samples
